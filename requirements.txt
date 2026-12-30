@@ -1,2 +1,2 @@
-customtkinter
-pygame
+pygame>=2.6.1
+customtkinter>=5.2.2
