@@ -6,7 +6,7 @@ Designed for focused, distraction-free learning.
 ## Overview
 English Sentence Builder is an interactive English learning app where you build correct sentences by arranging scrambled words in the proper order. Click the shuffled words in sequence to complete the sentence. Sound feedback for correct and incorrect answers helps you develop a natural sense of English word order.
 
-<img width="3200" height="1800" alt="2026-12-31_03-38-30" src="https://github.com/user-attachments/assets/61639510-d297-48e3-8af8-a613a7e7b47c" />
+<img width="3200" height="1800" alt="2026-12-31_16-14-28" src="https://github.com/user-attachments/assets/56f61127-95fd-4e87-87f5-35147ca0f6fa" />
 
 
 
